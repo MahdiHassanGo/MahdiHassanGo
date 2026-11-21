@@ -2,7 +2,7 @@
 
 # 🚀 Mahdi Hassan Noor Asif
 
-### Full-Stack Developer • Machine Learning Researcher • 7 Research Publications • CTF Finalist
+### Software Engineer • Agentic AI & ML Researcher • 7 Research Publications • CTF Finalist
 
 B.Sc. in Computer Science & Engineering, **American International University-Bangladesh (AIUB), Class of 2026**
 
@@ -25,14 +25,15 @@ B.Sc. in Computer Science & Engineering, **American International University-Ban
 
 ## 💫 About Me
 
-I'm a **Computer Science and Engineering graduate from AIUB (2026)** and a full-stack developer with hands-on experience building responsive web applications, RESTful APIs, and secure, role-based systems. Alongside software engineering, I work on applied machine learning and cybersecurity research, with **7 research publications** spanning IEEE conferences, Springer proceedings, and journals.
+I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2026) specializing in **Agentic RAG state machines, multimodal intelligence, and secure full-stack architectures**. Alongside building production web applications, I conduct cybersecurity and applied machine learning research, with **7 peer-reviewed publications** across IEEE conferences, Springer proceedings, and journals.
 
 - 🎓 **Education:** B.Sc. in Computer Science and Engineering, **American International University-Bangladesh (AIUB)** — graduated **2026**.
-- 🔬 **Research:** Part-time **IT & Machine Learning Researcher at NEDAAS Lab**, working across software systems, machine learning, and applied research.
-- 💻 **Engineering:** TypeScript, JavaScript, React.js, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, REST APIs, authentication, and deployment.
-- 🔐 **Security:** Interested in Zero Trust Architecture, MFA, role-based access control (RBAC), and CTF challenges.
+- 🔬 **Research:** Part-time **IT & Machine Learning Researcher at NEDAAS Lab**, researching Zero Trust architectures, explainable AI, and intelligent systems.
+- 🧠 **AI & ML:** LangGraph, LangChain, Corrective RAG (CRAG), Self-RAG, LiteLLM, PyTorch, Whisper, FAISS, BM25, FlashRank Reranker, vector databases (`pgvector`).
+- 💻 **Engineering:** TypeScript, Python, Next.js (App Router), React.js, FastAPI, Node.js, Express.js, PostgreSQL, MongoDB, Redis, Docker, and REST APIs.
+- 🔐 **Security:** Zero Trust Architecture, AST SQL sanitization, role-based access control (RBAC), JWT, and FHIR R4 clinical data standards.
 - 🚩 **CTF:** **4th place** in the AIUB Inter-University CTF 2026 preliminary round with **Team ChatGPT**, qualifying for the **Top-30 Grand Final**.
-- 🎮 **Outside of work:** Software architecture, deep learning, CTFs, and story-driven games.
+- 🎮 **Outside of work:** Agentic system design, CTFs, deep learning papers, and story-driven games.
 
 ---
 
@@ -41,32 +42,33 @@ I'm a **Computer Science and Engineering graduate from AIUB (2026)** and a full-
 **IT & Machine Learning Researcher (Part-time) — NEDAAS Lab**  
 *November 2025 – Present*
 - Develop and maintain full-stack applications and Node.js/Express.js APIs backed by MongoDB and JWT authentication.
-- Support API integration, deployment, debugging, and technical maintenance alongside research activities.
+- Support API integration, deployment, debugging, and technical maintenance alongside applied research activities.
 
 **Software Engineer Intern — nextED Advisors**  
 *June 2026 – September 2026*
-- Led backend development for the **NextED Customer Service Management System**, also contributing to frontend implementation.
-- Built REST APIs with **Node.js, Express.js, TypeScript, PostgreSQL, Prisma ORM, JWT, and Zod**.
-- Worked on database operations, authorization, payment-related integration, testing, and deployment support.
+- Owned backend development for the **NextED Customer Service Management System**, contributing ~20% of frontend implementation.
+- Built type-safe REST APIs with **Node.js, Express.js, TypeScript, PostgreSQL, Prisma ORM, JWT, and Zod**.
+- Implemented database operations, authorization, payment workflows, unit testing, and production deployment configuration.
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Engineering Projects
 
 | Project | What I Built | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🧬 NEDAAS Lab Website** | Backend for the official research-lab website, including authenticated endpoints, persistent data storage, and API integration. | `Node.js` `Express.js` `MongoDB` `JWT` `React.js` | [🌐 Live](https://www.nedaas.org) · [Frontend](https://github.com/MahdiHassanGo/NEDAAS-React) · [Backend](https://github.com/MahdiHassanGo/NEDAAS-backend) |
-| **🎓 University Management System** | Full-stack academic platform with student, instructor, and admin dashboards; enrollment, attendance, exams, GPA/CGPA, and fee-management workflows. | `Next.js` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma` `RBAC` | [🌐 Live](https://university-management-system-fronte-ten.vercel.app/) · [Frontend](https://github.com/MahdiHassanGo/University-management-System-Frontend-) · [Backend](https://github.com/MahdiHassanGo/University-Management-System) |
-| **🛠️ FixItNow Marketplace** | Role-based services marketplace with technician discovery, booking, secure access, and Stripe payment workflows. | `Next.js` `TypeScript` `Node.js` `PostgreSQL` `Stripe` | [🌐 Live](https://fix-it-now-frontend-gamma.vercel.app/) · [💻 Repository](https://github.com/MahdiHassanGo/FixItNow) |
-| **🦐 AquaShield AI** | Shrimp-disease image classification prototype combining a web interface with a deep-learning inference workflow. | `Next.js` `TypeScript` `FastAPI` `PyTorch` `PostgreSQL` | [🌐 Live](https://aqua-shield-ai.vercel.app) · [💻 Repository](https://github.com/MahdiHassanGo/AquaShield-AI) |
-| **🎓 Academix** | Education management platform with role-based dashboards connecting parents, teachers, and institution administrators. | `React.js` `Node.js` `Express.js` `MongoDB` `Firebase` | [🌐 Live](https://academix-a7d0b.web.app/) · [💻 GitHub Profile](https://github.com/MahdiHassanGo) |
-| **🎟️ EzyTicket Solution** | Multi-service ticket-booking platform for bus, event, and movie reservations with OTP confirmation and analytics. | `React.js` `Tailwind CSS` `Firebase` `Node.js` `MongoDB` | [🌐 Live](https://ezyticket-7198b.web.app/) · [💻 GitHub Profile](https://github.com/MahdiHassanGo) |
+| **🏥 Synapse Clinical** | Multi-Model Agentic CRAG healthcare platform with dual LangGraph state machines (14-node Clinician graph & 10-node Patient graph), Corrective RAG (CRAG) chunk grading, Self-RAG citation critique, AST SQL guardrails, deterministic pharmacovigilance engine, and bilingual (EN/BN) patient triage. | `Python` `FastAPI` `LangGraph` `Next.js 15` `TypeScript` `FAISS` `BM25` `FlashRank` `Docker` | [💻 Repository](https://github.com/MahdiHassanGo/Synapse-Clinical-An-Agentic-CRAG) |
+| **🎬 ClipForge** | AI-powered video clipping studio converting long VODs and streams into 9:16 vertical highlights. Features multimodal moment detection (Whisper, vocal burst contrast, gameplay motion, face-cam framing), live Twitch/YouTube chat velocity tracking (MPS & keyword density), and dual HLS manifest muxing. | `Next.js 15` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma` `Whisper` `FFmpeg` | [💻 Repository](https://github.com/MahdiHassanGo/ClipForge) |
+| **🩺 Bangladesh Specialized Hospital AI** | Full-stack healthcare management portal with semantic doctor discovery powered by LangChain & PostgreSQL `pgvector`, Redis multi-turn session memory, 20-min appointment scheduling, tokenized bKash payment gateway, and automated digital PDF prescriptions. | `Next.js` `TypeScript` `Express.js` `PostgreSQL (pgvector)` `Prisma` `Redis` `LangChain` `bKash` | [🌐 Live](https://healthcare-frontend-production-3ce69b5c.up.railway.app) · [API](https://healthcare-backend-production-9c03f7c4.up.railway.app) · [💻 Repo](https://github.com/MahdiHassanGo/AI-Powered-Hospital-Management-System-) |
+| **🎓 University Management System** | Full-stack academic management platform supporting students, faculty, and administrators with role-based dashboards, course enrollment, attendance, examinations, GPA/CGPA automation, and bKash tuition payment integration. | `Next.js` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma` `RBAC` `Zod` | [🌐 Live](https://university-management-system-fronte-ten.vercel.app/) · [Frontend](https://github.com/MahdiHassanGo/University-management-System-Frontend-) · [Backend](https://github.com/MahdiHassanGo/University-Management-System) |
+| **🧬 NEDAAS Lab Website** | Backend for the official research laboratory website, including secure REST APIs, JWT authentication, MongoDB document storage, and frontend integration. | `Node.js` `Express.js` `MongoDB` `JWT` `React.js` `Tailwind CSS` | [🌐 Live](https://www.nedaas.org) · [Frontend](https://github.com/MahdiHassanGo/NEDAAS-React) · [Backend](https://github.com/MahdiHassanGo/NEDAAS-backend) |
+| **🛠️ FixItNow Marketplace** | Role-based home-services marketplace for customers, technicians, and administrators with technician booking, request dispatch, and Stripe payment integration. | `Next.js` `TypeScript` `Node.js` `PostgreSQL` `Stripe` `Tailwind CSS` | [🌐 Live](https://fix-it-now-frontend-gamma.vercel.app/) · [💻 Repository](https://github.com/MahdiHassanGo/FixItNow) |
+| **🦐 AquaShield AI** | Aquaculture health monitoring prototype combining a responsive dashboard with a deep-learning-based shrimp disease image classification pipeline. | `Next.js` `TypeScript` `FastAPI` `PyTorch` `PostgreSQL` `Tailwind CSS` | [🌐 Live](https://aqua-shield-ai.vercel.app) · [💻 Repository](https://github.com/MahdiHassanGo/AquaShield-AI) |
 
 ---
 
 ## 📚 Research Publications
 
-**7 publications (2025–2026)** across cybersecurity, machine learning, explainable AI, computer vision, and intelligent transportation.
+**7 peer-reviewed publications (2025–2026)** across cybersecurity, machine learning, explainable AI, computer vision, and intelligent transportation:
 
 1. **[A Prototype-Based Zero Trust Architecture for Secure Access Control in Enterprise Networks](https://doi.org/10.1007/978-3-032-14775-2_3)** (2026)  
    **First author** · *Springer, Lecture Notes in Networks and Systems, Vol. 1788 (ICDAI 2025)*, pp. 29–39.  
@@ -97,40 +99,49 @@ I'm a **Computer Science and Engineering graduate from AIUB (2026)** and a full-
 ### 🗣️ Languages
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
+### 🧠 Agentic AI, ML & Vector Search
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+`Corrective RAG (CRAG)` · `Self-RAG` · `LiteLLM` · `FAISS` · `BM25` · `FlashRank Reranker` · `pgvector` · `Whisper` · `FFmpeg`
+
 ### 🎨 Frontend
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
-### ⚙️ Backend, Data & Security
+### ⚙️ Backend, Databases & Security
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
-`REST APIs` · `RBAC` · `Zod` · `WebSockets` · `Mongoose` · `Better Auth` · `API Integration`
+`Zero Trust` · `AST SQL Sanitization` · `RBAC` · `Zod` · `WebSockets` · `FHIR R4` · `bKash Tokenized Gateway`
 
-### 🧠 ML, Testing & Developer Tools
+### 🛠️ Developer Tools & DevOps
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 
 ---
 
@@ -138,7 +149,7 @@ I'm a **Computer Science and Engineering graduate from AIUB (2026)** and a full-
 
 - 🏅 **4th place**, AIUB Inter-University CTF 2026 preliminary round (**Team ChatGPT**); qualified for the **Top-30 Grand Final**.
 - 🛡️ Completed all **24 challenges** in TryHackMe's **Advent of Cyber 2025**.
-- 🎤 Presented research at **IEEE ICCIT 2025** and **IEEE QPAIN 2026**; also received a presentation certificate at **IEEE SPICSCON 2026**.
+- 🎤 Presented research at **IEEE ICCIT 2025** and **IEEE QPAIN 2026**; received a presentation certificate at **IEEE SPICSCON 2026**.
 - 📜 Completed **AI-Driven Full Stack Web Engineer** (Programming Hero Next Level, 2026) and **Web Development** (Programming Hero, 2024).
 
 ---
