@@ -56,6 +56,7 @@ I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2
 
 | Project | What I Built | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **📦 ZUVVO** | Enterprise multi-tenant AI warehouse & supply chain management SaaS deployed across Vercel and Render. Features PostgreSQL `FORCE ROW LEVEL SECURITY` isolation, per-tenant `AES-256-GCM` encrypted file storage (Cloudflare R2), industry-adaptive workspaces (RMG/Construction/Supermarket/Logistics), bilingual (`EN`/`বাংলা`) dashboard & PDF memo converter, mixed Bangla/English Excel AI mapping with safe rollback, 1024-dim `pgvector` Hybrid RAG assistant (SQL + Vector + TSVECTOR via OpenRouter/DeepSeek), Corporate Mode maker-checker approvals, and zero-data `/superadmin` 30-min support consent. | `Next.js 15` `TypeScript` `Tailwind CSS v4` `Three.js` `GSAP` `FastAPI` `Python` `PostgreSQL (RLS + pgvector)` `Redis` `Cloudflare R2` `OpenRouter` `Docker` | [🌐 Live](https://zevoo-amber.vercel.app) · [API](https://zuvvo-warehouse-supplychain.onrender.com/health) · [💻 Repository](https://github.com/MahdiHassanGo/ZUVVO-Warehouse-SupplyChain-) |
 | **🚗 GariMarket AI** | Full-stack Bangladesh car search, cheapest-deal comparison, and grounded AI advisory platform deployed on Vercel. Features an 8-node LangGraph Hybrid RAG pipeline (LanceDB + live Tavily BD portal search across `bikroy.com`, `garirbazar.com`, `cars45.com.bd`, `bhalogari.com` with URL liveness filtering), Upper Price Comparison panel (cheapest match + 3–4 close-price alternative models), Facebook post text importer, field-level price/phone verifier, and per-request nonce CSP + CSRF security. | `Next.js 15` `TypeScript` `Tailwind CSS v4` `Express 5` `Bun` `LangGraph` `LanceDB` `Tavily` `OpenRouter` `Prisma` | [🌐 Live](https://garimarket-frontend.vercel.app) · [API](https://garimarket-backend.vercel.app/api/v1/health) · [💻 Repository](https://github.com/MahdiHassanGo/GariMarketAI) |
 | **🏥 Synapse Clinical** | Multi-Model Agentic CRAG healthcare platform with dual LangGraph state machines (14-node Clinician graph & 10-node Patient graph), Corrective RAG (CRAG) chunk grading, Self-RAG citation critique, AST SQL guardrails, deterministic pharmacovigilance engine, and bilingual (EN/BN) patient triage. | `Python` `FastAPI` `LangGraph` `Next.js 15` `TypeScript` `FAISS` `BM25` `FlashRank` `Docker` | [💻 Repository](https://github.com/MahdiHassanGo/Synapse-Clinical-An-Agentic-CRAG) |
 | **🎬 ClipForge** | Autonomous video clipping studio converting long VODs and streams into 9:16 vertical highlights. Features multimodal moment detection (Whisper, vocal burst contrast, gameplay motion, face-cam framing), live Twitch/YouTube chat velocity tracking (MPS & keyword density), and dual HLS manifest muxing. | `Next.js 15` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma` `Whisper` `FFmpeg` | [🌐 Live](https://clipforge-app-production.up.railway.app) · [💻 Repository](https://github.com/MahdiHassanGo/ClipForge) |
@@ -113,7 +114,7 @@ I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-`Corrective RAG (CRAG)` · `Self-RAG` · `LiteLLM` · `FAISS` · `BM25` · `FlashRank Reranker` · `pgvector` · `Whisper` · `FFmpeg`
+`Corrective RAG (CRAG)` · `Self-RAG` · `LiteLLM` · `FAISS` · `BM25` · `FlashRank Reranker` · `pgvector` · `BGE-M3` · `Whisper` · `FFmpeg`
 
 ### 🎨 Frontend
 
@@ -134,7 +135,7 @@ I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
-`Zero Trust` · `AST SQL Sanitization` · `RBAC` · `Zod` · `WebSockets` · `FHIR R4` · `bKash Tokenized Gateway`
+`Zero Trust` · `PostgreSQL RLS` · `AES-256-GCM` · `AST SQL Sanitization` · `SQLAlchemy` · `Celery` · `RBAC` · `Zod` · `Cloudflare R2` · `WebSockets` · `FHIR R4` · `bKash Tokenized Gateway`
 
 ### 🛠️ Developer Tools & DevOps
 
