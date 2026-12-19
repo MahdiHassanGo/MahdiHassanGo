@@ -151,7 +151,6 @@ I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2
 - 🏅 **4th place**, AIUB Inter-University CTF 2026 preliminary round (**Team ChatGPT**); qualified for the **Top-30 Grand Final**.
 - 🛡️ Completed all **24 challenges** in TryHackMe's **Advent of Cyber 2025**.
 - 🎤 Presented research at **IEEE ICCIT 2025** and **IEEE QPAIN 2026**; received a presentation certificate at **IEEE SPICSCON 2026**.
-- 📜 Completed **AI-Driven Full Stack Web Engineer** (Programming Hero Next Level, 2026) and **Web Development** (Programming Hero, 2024).
 
 ---
 
