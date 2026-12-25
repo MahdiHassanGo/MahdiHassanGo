@@ -6,8 +6,8 @@
 
 B.Sc. in Computer Science & Engineering, **American International University-Bangladesh (AIUB), Class of 2026**
 
-<a href="https://mahdihassan.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-mahdihassan.netlify.app-000000?style=for-the-badge&logo=netlify&logoColor=4DCEB3" alt="Portfolio" />
+<a href="https://mahdiasif.me/">
+  <img src="https://img.shields.io/badge/Portfolio-mahdiasif.me-1F3123?style=for-the-badge&logo=googlechrome&logoColor=F0DFC1" alt="Portfolio" />
 </a>
 <a href="mailto:contact.mahdiasif@gmail.com">
   <img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -28,10 +28,10 @@ B.Sc. in Computer Science & Engineering, **American International University-Ban
 I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2026) specializing in **Agentic RAG state machines, multimodal intelligence, and secure full-stack architectures**. Alongside building production web applications, I conduct cybersecurity and applied machine learning research, with **7 peer-reviewed publications** across IEEE conferences, Springer proceedings, and journals.
 
 - 🎓 **Education:** B.Sc. in Computer Science and Engineering, **American International University-Bangladesh (AIUB)** — graduated **2026**.
-- 🔬 **Research:** Part-time **IT & Machine Learning Researcher at NEDAAS Lab**, researching Zero Trust architectures, explainable AI, and intelligent systems.
-- 🧠 **AI & ML:** LangGraph, LangChain, Corrective RAG (CRAG), Self-RAG, LiteLLM, PyTorch, Whisper, FAISS, BM25, FlashRank Reranker, vector databases (`pgvector`).
-- 💻 **Engineering:** TypeScript, Python, Next.js (App Router), React.js, FastAPI, Node.js, Express.js, PostgreSQL, MongoDB, Redis, Docker, and REST APIs.
-- 🔐 **Security:** Zero Trust Architecture, AST SQL sanitization, role-based access control (RBAC), JWT, and FHIR R4 clinical data standards.
+- 💻 **Role:** Part-time **Software Developer at NEDAAS Lab**, developing and maintaining the official lab website.
+- 🧠 **AI & ML:** LangGraph, LangChain, Hybrid RAG (`SQL + LanceDB/pgvector`), Corrective RAG (CRAG), Self-RAG, QLoRA, OpenRouter, PyTorch, Whisper, FAISS, BM25, FlashRank Reranker.
+- 🛠️ **Engineering:** TypeScript, Python, Next.js 15, React 19, Tailwind CSS v4, TanStack Query, FastAPI, Node.js, Bun, Express 5, Celery, PostgreSQL (RLS, pgvector), LanceDB, MongoDB, Redis (Upstash), Prisma, SQLAlchemy, Docker.
+- 🔐 **Security:** Zero Trust Architecture, OWASP Top 10:2025 & LLM Top 10:2026, AES-256-GCM KMS, Argon2id, TOTP MFA, AST SQL sanitization, RBAC, JWT, Zod, CSP/CSRF, FHIR R4.
 - 🚩 **CTF:** **4th place** in the AIUB Inter-University CTF 2026 preliminary round with **Team ChatGPT**, qualifying for the **Top-30 Grand Final**.
 - 🎮 **Outside of work:** Agentic system design, CTFs, deep learning papers, and story-driven games.
 
@@ -39,16 +39,16 @@ I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2
 
 ## 💼 Professional Experience
 
-**IT & Machine Learning Researcher (Part-time) — NEDAAS Lab**  
-*November 2025 – Present*
-- Develop and maintain full-stack applications and Node.js/Express.js APIs backed by MongoDB and JWT authentication.
-- Support API integration, deployment, debugging, and technical maintenance alongside applied research activities.
-
 **Software Engineer Intern — nextED Advisors**  
 *June 2026 – September 2026*
-- Owned backend development for the **NextED Customer Service Management System**, contributing ~20% of frontend implementation.
-- Built type-safe REST APIs with **Node.js, Express.js, TypeScript, PostgreSQL, Prisma ORM, JWT, and Zod**.
-- Implemented database operations, authorization, payment workflows, unit testing, and production deployment configuration.
+- Worked under senior developers on backend tasks for the **NextED Customer Service Management System** and contributed ~20% of frontend implementation.
+- Integrated an **AI chatbot system** into both the customer service system and the main homepage.
+- Built type-safe REST APIs with **Node.js, Express.js, TypeScript, PostgreSQL, Prisma ORM, JWT, and Zod**, plus payment integrations, testing, and production deployment support.
+
+**Software Developer (Part-time) — NEDAAS Lab**  
+*November 2025 – Present*
+- Developed and maintained the official **NEDAAS Lab website** across separated **React** frontend and **Node.js / Express.js** backend repositories.
+- Built REST APIs with **MongoDB** data storage and **JWT-based authentication**, handling API integrations, deployment, debugging, and ongoing technical maintenance.
 
 ---
 
@@ -57,6 +57,7 @@ I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2
 | Project | What I Built | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **📦 ZUVVO** | Enterprise multi-tenant AI warehouse & supply chain management SaaS deployed across Vercel and Render. Features PostgreSQL `FORCE ROW LEVEL SECURITY` isolation, per-tenant `AES-256-GCM` encrypted file storage (Cloudflare R2), industry-adaptive workspaces (RMG/Construction/Supermarket/Logistics), bilingual (`EN`/`বাংলা`) dashboard & PDF memo converter, mixed Bangla/English Excel AI mapping with safe rollback, 1024-dim `pgvector` Hybrid RAG assistant (SQL + Vector + TSVECTOR via OpenRouter/DeepSeek), Corporate Mode maker-checker approvals, and zero-data `/superadmin` 30-min support consent. | `Next.js 15` `TypeScript` `Tailwind CSS v4` `Three.js` `GSAP` `FastAPI` `Python` `PostgreSQL (RLS + pgvector)` `Redis` `Cloudflare R2` `OpenRouter` `Docker` | [🌐 Live](https://zevoo-amber.vercel.app) · [API](https://zuvvo-warehouse-supplychain.onrender.com/health) · [💻 Repository](https://github.com/MahdiHassanGo/ZUVVO-Warehouse-SupplyChain-) |
+| **🏠 RentWise AI** | Full-stack rental property decision platform & Hybrid RAG advisor deployed on Vercel. Features an 8-node LangGraph Hybrid RAG pipeline pairing deterministic PostgreSQL hard-constraint filtering with LanceDB ranking (cutting constraint violations from **76.25% to 0%**, Recall@5: 1.0000, nDCG@5: 0.9563), field-level BDT/citation verifier with bounded repair, and OWASP Top 10:2025/LLM:2026 controls (`__Host-` cookies, CSRF, Argon2id, TOTP MFA, nonce CSP). Verified with Vitest (39/39) & Playwright/Axe WCAG 2.2 AA. | `Next.js 15` `TypeScript` `Express 5` `Bun` `Prisma` `PostgreSQL` `LanceDB` `Redis` `LangGraph` `Argon2id` `Vitest` `Playwright` | [🌐 Live](https://rentwiseai-frontend.vercel.app) · [API](https://rentwiseai-backend.vercel.app/api/v1/health/ready) · [💻 Repository](https://github.com/MahdiHassanGo/RentWise-AI) |
 | **🚗 GariMarket AI** | Full-stack Bangladesh car search, cheapest-deal comparison, and grounded AI advisory platform deployed on Vercel. Features an 8-node LangGraph Hybrid RAG pipeline (LanceDB + live Tavily BD portal search across `bikroy.com`, `garirbazar.com`, `cars45.com.bd`, `bhalogari.com` with URL liveness filtering), Upper Price Comparison panel (cheapest match + 3–4 close-price alternative models), Facebook post text importer, field-level price/phone verifier, and per-request nonce CSP + CSRF security. | `Next.js 15` `TypeScript` `Tailwind CSS v4` `Express 5` `Bun` `LangGraph` `LanceDB` `Tavily` `OpenRouter` `Prisma` | [🌐 Live](https://garimarket-frontend.vercel.app) · [API](https://garimarket-backend.vercel.app/api/v1/health) · [💻 Repository](https://github.com/MahdiHassanGo/GariMarketAI) |
 | **🏥 Synapse Clinical** | Multi-Model Agentic CRAG healthcare platform with dual LangGraph state machines (14-node Clinician graph & 10-node Patient graph), Corrective RAG (CRAG) chunk grading, Self-RAG citation critique, AST SQL guardrails, deterministic pharmacovigilance engine, and bilingual (EN/BN) patient triage. | `Python` `FastAPI` `LangGraph` `Next.js 15` `TypeScript` `FAISS` `BM25` `FlashRank` `Docker` | [💻 Repository](https://github.com/MahdiHassanGo/Synapse-Clinical-An-Agentic-CRAG) |
 | **🎬 ClipForge** | Autonomous video clipping studio converting long VODs and streams into 9:16 vertical highlights. Features multimodal moment detection (Whisper, vocal burst contrast, gameplay motion, face-cam framing), live Twitch/YouTube chat velocity tracking (MPS & keyword density), and dual HLS manifest muxing. | `Next.js 15` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma` `Whisper` `FFmpeg` | [🌐 Live](https://clipforge-app-production.up.railway.app) · [💻 Repository](https://github.com/MahdiHassanGo/ClipForge) |
@@ -113,7 +114,7 @@ I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-`Corrective RAG (CRAG)` · `Self-RAG` · `LiteLLM` · `FAISS` · `BM25` · `FlashRank Reranker` · `pgvector` · `BGE-M3` · `Whisper` · `FFmpeg`
+`Corrective RAG (CRAG)` · `Self-RAG` · `QLoRA` · `OpenRouter` · `LanceDB` · `FAISS` · `BM25` · `FlashRank Reranker` · `pgvector` · `BGE-M3` · `Whisper` · `FFmpeg`
 
 ### 🎨 Frontend
 
@@ -134,7 +135,7 @@ I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
-`Zero Trust` · `PostgreSQL RLS` · `AES-256-GCM` · `AST SQL Sanitization` · `SQLAlchemy` · `Celery` · `RBAC` · `Zod` · `Cloudflare R2` · `WebSockets` · `FHIR R4` · `bKash Tokenized Gateway`
+`Zero Trust` · `PostgreSQL RLS` · `OWASP Top 10:2025 / LLM:2026` · `AES-256-GCM` · `Argon2id` · `TOTP MFA` · `AST SQL Sanitization` · `SQLAlchemy` · `Celery` · `RBAC` · `Zod` · `Cloudflare R2` · `SSE` · `WebSockets` · `FHIR R4` · `bKash Tokenized Gateway`
 
 ### 🛠️ Developer Tools & DevOps
 
@@ -151,6 +152,8 @@ I'm a **Software Engineer and Applied AI Researcher** (B.Sc. in CSE from AIUB, 2
 - 🏅 **4th place**, AIUB Inter-University CTF 2026 preliminary round (**Team ChatGPT**); qualified for the **Top-30 Grand Final**.
 - 🛡️ Completed all **24 challenges** in TryHackMe's **Advent of Cyber 2025**.
 - 🎤 Presented research at **IEEE ICCIT 2025** and **IEEE QPAIN 2026**; received a presentation certificate at **IEEE SPICSCON 2026**.
+- 📄 Received two Certificates of Recognition at the **11th International Integrative Research Conference (BARD)** and attended the **KFUPM Smart Mobility Conference** and **British Council GenAI Ethics Workshop**.
+- 📜 **Cisco IT Essentials** — Cisco Networking Academy (2022).
 
 ---
 
